@@ -8,9 +8,9 @@
 
 ***
 
-Class Inheritance in Ruby: `def MountainBike < Bicycle`
+Class Inheritance in Ruby: `def Child < Parent`
 
-* `MountainBike` now inherits everything within `Bicycle`!
+* `Child` class now inherits everything within `Parent` class!
 
 ***
 
