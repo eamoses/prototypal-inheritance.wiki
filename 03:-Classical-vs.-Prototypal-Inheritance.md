@@ -40,4 +40,4 @@ parent.hasOwnProperty("foo"); // true
 infant.foo(); // "bar"
 ```
 
-`Object.create()` creates a new, empty object that has `mother` in its prototype chain. That means that even though `infant` doesn’t have its own foo() method, it has access to the foo() method from `mother`.
+`Object.create()` creates a new, empty object that has `mother` in its prototype chain. That means that even though `infant` doesn’t have its own `foo()` method, it has access to the `foo()` method from `mother`.
