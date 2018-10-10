@@ -11,6 +11,7 @@
 Class Inheritance in Ruby: `def Infant < Mother`
 
 * `Infant` class now inherits everything within `Mother` class!
+* This is what's considered _classical_ inheritance.
 
 ***
 
