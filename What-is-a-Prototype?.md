@@ -12,8 +12,8 @@ Class Inheritance in Ruby: `def MountainBike < Bicycle`
 
 Inheritance in JavaScript: 
 
-`function Dog(){}`
 ```
+function Dog(){}
 Dog.prototype.bark = function() {
  console.log(‘woof!’);
 };
