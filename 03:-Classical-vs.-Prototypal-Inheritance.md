@@ -30,9 +30,9 @@ Javascript, on the other hand, is a prototype-based language. This means that be
 
 ```
 var mother = {
- foo: function() {
- console.log("bar");
- }
+    foo: function() {
+        console.log("bar");
+    }
 };
 var infant = Object.create( mother );
 infant.hasOwnProperty("foo"); // false
