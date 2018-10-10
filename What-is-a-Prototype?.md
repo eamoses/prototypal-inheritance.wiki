@@ -15,11 +15,18 @@ Class Inheritance in Ruby: `def Infant < Mother`
 
 ***
 
-Inheritance in JavaScript: 
+Prototypal Inheritance in JavaScript: 
 
 ```
-function Dog(){}
-Dog.prototype.bark = function() {
- console.log(‘woof!’);
+var mother = {
+ foo: function() {
+ console.log("bar");
+ }
 };
+var infant = Object.create( mother );
+infant.hasOwnProperty("foo"); // false
+parent.hasOwnProperty("foo"); // true
+infant.foo(); // "bar"
 ```
+
+`Object.create()` creates a new, empty object that has `mother` in its prototype chain. That means that even though `infant` doesn’t have its own foo() method, it has access to the foo() method from `mother`.
