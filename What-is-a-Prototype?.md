@@ -6,7 +6,11 @@
 
 **_Inheritance: To derive (a quality, characteristic, or predisposition) genetically from one's parents or ancestors._**
 
+***
+
 Class Inheritance in Ruby: `def MountainBike < Bicycle`
+
+***
 
 * Everything contained in Bicycle, MountainBike now inherits!
 
