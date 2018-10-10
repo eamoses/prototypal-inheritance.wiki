@@ -2,6 +2,8 @@
 
 ### Class Inheritance in Ruby
 
+As we've learned, Ruby is a class-based language.
+
 ***
 
 Class Inheritance in Ruby: `def Infant < Mother`
@@ -12,6 +14,8 @@ Class Inheritance in Ruby: `def Infant < Mother`
 ***
 
 ### Prototypal Inheritance in JavaScript
+
+Javascript, on the other hand, is a prototype-based language. This means that behavior reuse, or inheritance, is performed by cloning existing objects that serve as prototypes!
 
 ```
 var mother = {
