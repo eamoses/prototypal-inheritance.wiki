@@ -6,7 +6,13 @@ As we've learned, Ruby is a class-based language.
 
 ***
 
-Class Inheritance in Ruby: `def Infant < Mother`
+Class Inheritance in Ruby: 
+
+```
+def Infant < Mother
+    # Some code here
+end
+```
 
 * `Infant` class now inherits everything within `Mother` class!
 * This is what's considered _classical_ inheritance.
