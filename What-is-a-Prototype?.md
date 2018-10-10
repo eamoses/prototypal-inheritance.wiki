@@ -8,9 +8,9 @@
 
 ***
 
-Class Inheritance in Ruby: `def Child < Parent`
+Class Inheritance in Ruby: `def Infant < Mother`
 
-* `Child` class now inherits everything within `Parent` class!
+* `Infant` class now inherits everything within `Mother` class!
 
 ***
 
