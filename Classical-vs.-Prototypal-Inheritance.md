@@ -11,7 +11,7 @@ Class Inheritance in Ruby: `def Infant < Mother`
 
 ***
 
-Prototypal Inheritance in JavaScript: 
+### Prototypal Inheritance in JavaScript
 
 ```
 var mother = {
