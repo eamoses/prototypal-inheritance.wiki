@@ -10,7 +10,7 @@
 
 Class Inheritance in Ruby: `def MountainBike < Bicycle`
 
-* Everything contained in Bicycle, MountainBike now inherits!
+* `MountainBike` now inherits everything within `Bicycle`!
 
 ***
 
