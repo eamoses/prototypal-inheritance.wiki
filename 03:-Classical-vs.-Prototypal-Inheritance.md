@@ -9,8 +9,10 @@ As we've learned, Ruby is a class-based language.
 Class Inheritance in Ruby: 
 
 ```
-def Infant < Mother
-    # Some code here
+Class Infant < Mother
+    def someFunctionality
+        # Some code here
+    end
 end
 ```
 
