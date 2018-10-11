@@ -1,4 +1,4 @@
-Welcome to the prototypal inheritance in JavaScript wiki!
+In this lesson, we're going to learn about prototypal inheritance in JavaScript.
 
 Topics covered:
 
