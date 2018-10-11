@@ -32,12 +32,12 @@ Javascript, on the other hand, is a prototype-based language. This means that be
 Each JavaScript object has an internal `prototype` property pointing to another object called its prototype. We can see this in the console when we look at `Array.prototype`. Since a JS object can have only one prototype, the creation of objects inheriting from others creates a chain called the prototype chain.  
 
 ```
-var mother = {
+const mother = {
     foo: function() {
         console.log("bar");
     }
 };
-var infant = Object.create( mother );
+const infant = Object.create( mother );
 infant.hasOwnProperty("foo"); // false
 mother.hasOwnProperty("foo"); // true
 infant.foo(); // "bar"
