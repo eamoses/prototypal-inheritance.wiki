@@ -1,4 +1,4 @@
-## Classical vs. Prototypal Inheritance
+## Classical vs. Prototypal Inheritance Use Cases
 
 ### Class Inheritance in Ruby
 
@@ -42,3 +42,11 @@ infant.foo(); // "bar"
 ```
 
 `Object.create()` creates a new, empty object that has `mother` in its prototype chain. That means that even though `infant` doesn’t have its own `foo()` method, it has access to the `foo()` method from `mother`.
+
+If we weren't going to use prototypal inheritance, the code above would have a bit more repetition. The more complex the code, the more repetition you may start using in your program. This is where prototypal inheritance helps you out so you will maintain DRY code!
+
+
+***
+
+
+Each JavaScript object has an internal `prototype` property pointing to another object called its prototype. We can see this in the console when we look at `Array.prototype`. Since a JS object can have only one prototype, the creation of objects inheriting from others creates a chain called the prototype chain.  
