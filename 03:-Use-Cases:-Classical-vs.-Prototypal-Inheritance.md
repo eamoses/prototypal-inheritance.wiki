@@ -51,7 +51,7 @@ If we weren't going to use prototypal inheritance, the code above would have a b
 
 ```
 const mother = {
-  hello: function hello() {
+  hello: function() {
     return `Hello, my infant's name is ${ this.name }`;
   }
 };
