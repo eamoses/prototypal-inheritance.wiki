@@ -50,3 +50,19 @@ If we weren't going to use prototypal inheritance, the code above would have a b
 
 
 Each JavaScript object has an internal `prototype` property pointing to another object called its prototype. We can see this in the console when we look at `Array.prototype`. Since a JS object can have only one prototype, the creation of objects inheriting from others creates a chain called the prototype chain.  
+
+```
+const mother = {
+  hello: function hello() {
+    return `Hello, my infant's name is ${ this.name }`;
+  }
+};
+
+const infant = Object.assign({}, mother, {name: 'Alice'});
+
+const msg = infant.hello();
+
+console.log(msg); // Hello, my infant's name is Alice
+```
+
+With this, we can create the names of an entire family as they relate to the mother by using `Object.assign()`!
