@@ -56,7 +56,7 @@ const mother = {
   }
 };
 
-const infant = Object.assign({}, mother, {name: 'Alice'});
+const infant = Object.assign(mother, {name: 'Alice'});
 
 const msg = infant.hello();
 
