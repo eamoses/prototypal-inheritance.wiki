@@ -1,11 +1,11 @@
 ## The `new` Keyword
 
 ```
-function NEW(constructor, argsArray) {
-    var obj = {}; // step 1
-    obj.__proto__ = constructor.prototype; // step 2
-    constructor.apply(obj, argsArray); // step 3
-    return obj; // step 4
+function NEW(constructor, argsArray) { // Define NEW function
+    var obj = {}; // Create a new object
+    obj.__proto__ = constructor.prototype; // Link the object to its prototype, naming that link __proto__
+    constructor.apply(obj, argsArray); // Execute the constructor function, which sets the context (this) to the new object
+    return obj; // Return the created object
 }
 function Parent(name) {
     this.name = name;
