@@ -29,6 +29,8 @@ end
 
 Javascript, on the other hand, is a prototype-based language. This means that behavior reuse, or inheritance, is performed by cloning existing objects that serve as prototypes!
 
+Each JavaScript object has an internal `prototype` property pointing to another object called its prototype. We can see this in the console when we look at `Array.prototype`. Since a JS object can have only one prototype, the creation of objects inheriting from others creates a chain called the prototype chain.  
+
 ```
 var mother = {
     foo: function() {
@@ -48,8 +50,6 @@ If we weren't going to use prototypal inheritance, the code above would have a b
 
 ***
 
-
-Each JavaScript object has an internal `prototype` property pointing to another object called its prototype. We can see this in the console when we look at `Array.prototype`. Since a JS object can have only one prototype, the creation of objects inheriting from others creates a chain called the prototype chain.  
 
 ```
 const mother = {
