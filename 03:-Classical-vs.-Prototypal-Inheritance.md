@@ -19,6 +19,7 @@ Class Infant < Mother
 end
 ```
 
+* Creating a class which defines an object
 * `Infant` class now inherits everything within `Mother` class!
 * This is what's considered _classical_ inheritance.
 
