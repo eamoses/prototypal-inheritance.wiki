@@ -37,7 +37,7 @@ var mother = {
 };
 var infant = Object.create( mother );
 infant.hasOwnProperty("foo"); // false
-parent.hasOwnProperty("foo"); // true
+mother.hasOwnProperty("foo"); // true
 infant.foo(); // "bar"
 ```
 
