@@ -1,0 +1,1 @@
+![](https://github.com/eamoses/prototypal-inheritance/blob/master/Screen%20Shot%202018-10-11%20at%207.07.58%20PM.png?raw=true)
