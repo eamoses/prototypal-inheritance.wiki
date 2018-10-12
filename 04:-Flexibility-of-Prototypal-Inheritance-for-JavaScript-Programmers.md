@@ -18,7 +18,7 @@ class Infant < Parent
     include Cousin
 end
 
-p Alpaca.ancestors
+p Infant.ancestors
 # [Infant, Cousin, Parent, Object, Kernel, BasicObject]
 ```
 
