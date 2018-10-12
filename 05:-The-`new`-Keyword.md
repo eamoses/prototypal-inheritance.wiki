@@ -16,3 +16,5 @@ Parent.prototype.greet = function() {
 var mom = NEW(Parent, ["Mom"]);
 var dad = new Parent("Dad");
 ```
+
+[Constructor Reference on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/constructor)
